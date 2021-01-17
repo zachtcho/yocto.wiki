@@ -18,6 +18,29 @@ https://stackoverflow.com/questions/56237078/yocto-failed-to-run-qemu-could-not-
 
 unqemu qemux86-64 nographic
 
-Install vnc server: sudo gsettings set org.gnome.Vino require-encryption false
+git clone meta-altera, create my-layer => 53.5G HDD
 
+(Install vnc server: sudo gsettings set org.gnome.Vino require-encryption false)
+
+
+https://docs.yoctoproject.org/what-i-wish-id-known.html#what-i-wish-i-d-known-about-yocto-project
+https://www.yoctoproject.org/software-overview/
+
+Manual
+
+2:
+Overview and Concepts Manual
+Reference Manual
+
+3:
+Development Tasks Manual
+BitBake User Manual
+Application Development and the Extensible Software Development Kit (eSDK)
+
+5:
+Board Support Package Developer’s Guide
+Linux Kernel Development Manual
+Profiling and Tracing Manual
+Toaster User Manual
+Test Environment Manual
 
